@@ -17,4 +17,4 @@ pppic is a Python port of [dpic 2025.08.01](https://www.ece.uwaterloo.ca/~aplevi
 | Licence | BSD | Thus implied BSD aswell |
 
 > [!NOTE]
-> The reason [m4cmpy](https://github.com/pjrandewijk/m4cmpy) is used to post-process the [Circuit Macros](https://www.ece.uwaterloo.ca/~aplevich/Circuit_macros/) diagrammes is so that LaTeX can be utilised to process all figure text and mathematical equation etc.
+> The reason [m4cmpy](https://github.com/pjrandewijk/m4cmpy) is used to post-process the [Circuit Macros](https://www.ece.uwaterloo.ca/~aplevich/Circuit_macros/) diagrammes is so that LaTeX can be utilised to process all figure text and mathematical equation etc. inside the diagrammes.
