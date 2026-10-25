@@ -1,6 +1,6 @@
 # pppic
 
-pppic is a Python port of dpic 2025.08.01 restricted to one output format, PSTricks (`dpic -p`). For your workflow the output is effectively the same as dpic's, but it differs in output formats, speed, a few safety behaviours, and licensing.
+pppic is a Python port of dpic 2025.08.01 restricted to one output format, PSTricks (`dpic -p`). For my workflow test, the output is effectively the same as dpic's, but it differs in output formats, speed, a few safety behaviours.
 
 | | [dpic](https://gitlab.com/aplevich/dpic) |  pppic |
 |---|---|---|
@@ -14,4 +14,4 @@ pppic is a Python port of dpic 2025.08.01 restricted to one output format, PSTri
 | `rand()` | C library generator | Python generator seeded 0, so random-looking diagrams differ from dpic's |
 | Errors | dpic's own messages | Different wording, with a snippet of the text near each error. It reports every error found and keeps going, and `m4cm_lite` then refuses to produce output |
 | Speed | Compiled C, very fast | Most diagrams 0.1–0.5 s; the heaviest loop-generated plots (`trochoid`, `saw_pwm_sine`) take 10–17 s |
-| Licence | BSD | Not stated in the file yet (see below) |
+| Licence | BSD | Thus implied BSD aswell |
