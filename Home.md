@@ -15,3 +15,5 @@ pppic is a Python port of [dpic 2025.08.01](https://www.ece.uwaterloo.ca/~aplevi
 | Errors | dpic's own messages | Different wording, with a snippet of the text near each error. It reports every error found and keeps going, and `m4cm_lite` then refuses to produce output |
 | Speed | Compiled C, very fast | Most diagrams 0.1–0.5 s; the heaviest loop-generated plots (`trochoid`, `saw_pwm_sine`) take 10–17 s |
 | Licence | BSD | Thus implied BSD aswell |
+
+The reason [m4cmpy](https://github.com/pjrandewijk/m4cmpy) is used to post-process the [Circuit Macros](https://www.ece.uwaterloo.ca/~aplevich/Circuit_macros/) diagrammes is so that LaTeX can be utilised to process all figure text and mathematical equation etc.
