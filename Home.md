@@ -6,7 +6,7 @@ pppic is a Python port of [dpic 2025.08.01](https://www.ece.uwaterloo.ca/~aplevi
 |---|---|---|
 | Origin | J. D. Aplevich, C with a bison grammar; latest commit 31 July 2025 | Port of that release: grammar and actions from , lexer and macro handling from , PSTricks output from `pst.c`, bounding boxes from `backend.c` |
 | Install | Compiled `.exe` (the IT stumbling block) | One Python 3 file, standard library only |
-| Output formats | 11: LaTeX picture, PSTricks, TikZ/PGF, SVG, PDF, PostScript (raw and psfrag), MetaPost, mfpic, pict2e, eepic, xfig | PSTricks only. PDF, PNG and SVG come from MiKTeX via [m4cmpy](https://github.com/pjrandewijk/m4cmpy) |
+| Output formats | 11: LaTeX picture, PSTricks, TikZ/PGF, SVG, PDF, PostScript (raw and psfrag), MetaPost, mfpic, pict2e, eepic, xfig | PSTricks only. PDF, PNG and SVG come from LaTeX (MiKTeX or TeX Live) via [m4cmpy](https://github.com/pjrandewijk/m4cmpy) |
 | Language | Full pic plus dpic extensions | The same: macros with dpic's argument rules, `for`/`if`, `exec`, , `copy`, arrays, colours, splines, `chop`, `with … at`, env variables, /`.PS` width |
 | Shell commands (`sh`) | Allowed; `-z` disables `sh` and `copy` | Always ignored, with a warning |
 | `copy "file"` | Allowed | Allowed (needed for `dpictools.pic`) |
