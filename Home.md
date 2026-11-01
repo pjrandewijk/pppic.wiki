@@ -1,6 +1,6 @@
 # P&P-PIC/pppic
 
-pppic is a Python port of [dpic 2025.08.01](https://www.ece.uwaterloo.ca/~aplevich/dpic/) restricted to one output format, PSTricks (`dpic -p`). For my workflow test, the output is effectively the same as dpic's, but it differs in output formats, speed, a few safety behaviours.
+P&P-PIC/pppic is a Python port of [dpic 2025.08.01](https://www.ece.uwaterloo.ca/~aplevich/dpic/) restricted to one output format, PSTricks (`dpic -p`). For my workflow test, the output is effectively the same as dpic's, but it differs in output formats, speed, a few safety behaviours.
 
 | | [dpic](https://gitlab.com/aplevich/dpic) |  pppic |
 |---|---|---|
